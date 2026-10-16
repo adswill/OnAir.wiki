@@ -1,0 +1,1 @@
+[Website](https://on-air.dev) | [Releases](https://github.com/adswill/OnAir/releases) | [Issues](https://github.com/adswill/OnAir/issues) | [Discord](https://discord.gg/Kky9c6atm) | [Map](https://map.on-air.dev) | [Samples](https://files.on-air.dev)
