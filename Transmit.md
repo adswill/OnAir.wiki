@@ -4,7 +4,7 @@ The full list of modes offered and not offered, with the reason for each, is [do
 
 > **Licence and legal responsibility.** Transmitting needs a licence or permission where you are. You are responsible for what you emit and for not interfering with others, including services that people rely on for safety. Connect an antenna, an attenuator or a **dummy load** to the radio before you start. **No frequency or power limit is applied by OnAir**: the radio's own limits are the only ones, and you are responsible. This is the notice the app shows before the first transmission.
 
-> **Tested with loop-back only.** The three real transmit paths (HackRF, PlutoSDR, SoapySDR) were built from the radios' documented interfaces and have not been run on a real radio by the project: see [What has been tested](#what-has-been-tested).
+> **Transmit works.** The three transmit paths (HackRF, PlutoSDR, SoapySDR) have been used on a real radio by the maintainer and are also covered by loop-back tests: see [What has been tested](#what-has-been-tested).
 
 ## Where it is
 
@@ -47,6 +47,6 @@ The interface shows the reason for each: the cellular modes (the generators mode
 
 ## What has been tested
 
-The loop-back tests (a generated signal decoded again by OnAir), the HackRF sample conversion, the PlutoSDR path against a fake libiio and the SoapySDR path against a fake driver run in the project's test suite. No transmission by a real radio has been tested.
+The loop-back tests (a generated signal decoded again by OnAir), the HackRF sample conversion, the PlutoSDR path against a fake libiio and the SoapySDR path against a fake driver run in the project's test suite. The maintainer has used transmit on a real radio.
 
 See also [Legal](Legal).
