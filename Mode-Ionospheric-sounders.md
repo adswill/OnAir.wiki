@@ -6,6 +6,8 @@
 | **Default sample rate** | 20 Msps |
 | **In the mode list** | Chirp sweeps, 0 - 30 MHz |
 
+Step-by-step: [[Tutorial-Ionospheric-sounders]]
+
 ## What Ionospheric sounders is
 
 Ionosondes are HF chirp transmitters that probe the ionosphere. Their sweeps are visible all over the shortwave bands.

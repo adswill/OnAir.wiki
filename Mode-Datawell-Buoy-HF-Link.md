@@ -7,6 +7,8 @@
 | **Default sample rate** | 250 ksps |
 | **In the mode list** | Wave buoys, HF |
 
+Step-by-step: [[Tutorial-Datawell-Buoy-HF-Link]]
+
 ## What Datawell Buoy HF Link is
 
 Datawell Waverider wave buoys send their measurements to a shore receiver on HF (25.5 to 35.5 MHz, up to 45 MHz on request) as FSK.

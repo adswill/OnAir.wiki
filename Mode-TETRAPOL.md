@@ -7,6 +7,8 @@
 | **Default sample rate** | 250 ksps |
 | **In the mode list** | Network info, UHF |
 
+Step-by-step: [[Tutorial-TETRAPOL]]
+
 ## What TETRAPOL is
 
 TETRAPOL is a digital trunked radio system with its own air interface (GMSK, 8 kbit/s, 10 / 12.5 kHz channels, PAS 0001-2), different from TETRA. OnAir shows the network information the control channel broadcasts.

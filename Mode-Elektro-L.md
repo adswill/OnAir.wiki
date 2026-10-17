@@ -7,6 +7,8 @@
 | **Default sample rate** | 2.4 Msps |
 | **In the mode list** | Weather images, 1691 MHz |
 
+Step-by-step: [[Tutorial-Elektro-L]]
+
 ## What Elektro-L is
 
 Elektro-L N3, N4 and N5 are Russian geostationary weather satellites. OnAir receives their L-band HRIT / LRIT images around 1691 MHz with the same chain as GOES, and the GGAK space-weather telemetry at 1693 MHz.

@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Radar chirps, HF |
 
+Step-by-step: [[Tutorial-CODAR-HF-ocean-radar]]
+
 ## What CODAR / HF ocean radar is
 
 SeaSonde-class coastal radars sweep the sea with FMCW chirps in the ITU oceanographic radar bands (4.4 to 42.5 MHz). OnAir finds and measures the sweeps; it is a monitor of the signals, and never claims a position.

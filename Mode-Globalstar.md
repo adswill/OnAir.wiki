@@ -7,6 +7,8 @@
 | **Default sample rate** | 10 Msps |
 | **In the mode list** | Satellites, 1.6 GHz |
 
+Step-by-step: [[Tutorial-Globalstar]]
+
 ## What Globalstar is
 
 Globalstar is a satellite phone and IoT network on L band. Its downlink is spread and encrypted, so OnAir only monitors activity, power and Doppler.

@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Ship calls, 2187.5 kHz |
 
+Step-by-step: [[Tutorial-DSC]]
+
 ## What DSC is
 
 Digital Selective Calling is the maritime distress and calling system on VHF and HF: a short digital burst that alerts and addresses ships and coast stations.

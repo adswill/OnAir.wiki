@@ -7,6 +7,8 @@
 | **Default sample rate** | 256 ksps |
 | **In the mode list** | Ident, 190-535 kHz |
 
+Step-by-step: [[Tutorial-NDB]]
+
 ## What NDB is
 
 Non-directional beacons are long-wave radio beacons, usually between 190 and 535 kHz (some sit higher), used for navigation. Each sends its identification in Morse code at about 7 words per minute.

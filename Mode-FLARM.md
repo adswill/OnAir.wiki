@@ -7,6 +7,8 @@
 | **Default sample rate** | 1 Msps |
 | **In the mode list** | Gliders, 868.2 / 868.4 MHz |
 
+Step-by-step: [[Tutorial-FLARM]]
+
 ## What FLARM is
 
 FLARM is the collision-avoidance broadcast of gliders and light aircraft on 868 MHz.

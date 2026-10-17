@@ -7,6 +7,8 @@
 | **Default sample rate** | 20 Msps |
 | **In the mode list** | IoT, sub-GHz |
 
+Step-by-step: [[Tutorial-Wi-SUN-FAN]]
+
 ## What Wi-SUN FAN is
 
 Wi-SUN FAN is a smart utility mesh network (smart meters, street lights) on IEEE 802.15.4g FSK at 50, 100 and 150 kbit/s, with band plans for every Wi-SUN region from 470 MHz to 2.4 GHz. The nodes hop over every channel, so OnAir can look at a whole band at once (a fast radio is needed for that).

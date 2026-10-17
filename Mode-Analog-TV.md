@@ -7,6 +7,8 @@
 | **Default sample rate** | 10 Msps |
 | **In the mode list** | PAL, SECAM, NTSC |
 
+Step-by-step: [[Tutorial-Analog-TV]]
+
 ## What Analog TV is
 
 Analogue television (PAL, SECAM, NTSC and their regional variants) is switched off in many countries but still exists on cable, in test equipment and in vintage setups.

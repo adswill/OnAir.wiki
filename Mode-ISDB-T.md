@@ -5,6 +5,8 @@
 | **Group** | [TV](Modes#tv) |
 | **In the mode list** | Japan, Brazil |
 
+Step-by-step: [[Tutorial-ISDB-T]]
+
 ## What ISDB-T is
 
 ISDB-T is the terrestrial television standard of Japan, Brazil and most of South America. It splits a 6 MHz channel into 13 segments, one of which can carry one-segment mobile TV.

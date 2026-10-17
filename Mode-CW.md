@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Morse, 14.020 MHz |
 
+Step-by-step: [[Tutorial-CW]]
+
 ## What CW is
 
 CW is Morse code sent by keying a carrier on and off. A skimmer reads many CW signals at once.

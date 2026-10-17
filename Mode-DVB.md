@@ -5,6 +5,8 @@
 | **Group** | [TV](Modes#tv) |
 | **In the mode list** | T2 and T, automatic |
 
+Step-by-step: [[Tutorial-DVB]]
+
 ## What DVB is
 
 DVB-T2 and DVB-T are the digital terrestrial television standards used across Europe, the Middle East, Africa, Asia and Australia. A channel is 1.7 to 8 MHz wide and carries several TV and radio services in one MPEG transport stream.

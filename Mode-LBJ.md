@@ -6,6 +6,8 @@
 | **Default sample rate** | 960 ksps |
 | **In the mode list** | Train warning, 821 MHz |
 
+Step-by-step: [[Tutorial-LBJ]]
+
 ## What LBJ is
 
 LBJ is the Chinese railway train broadcast: FM on a UHF warning channel (about 821.2375 MHz) carrying 1200 bit/s FSK frames with a train number, a kilometre marker and locomotive data.

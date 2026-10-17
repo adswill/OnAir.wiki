@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | WSJT, 1.8366 MHz |
 
+Step-by-step: [[Tutorial-FST4]]
+
 ## What FST4 is
 
 FST4 (and FST4W) is a weak-signal digital mode of the WSJT family for the low bands.

@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Digital voice, 433.475 MHz |
 
+Step-by-step: [[Tutorial-M17]]
+
 ## What M17 is
 
 M17 is an open digital voice and data protocol for VHF and UHF amateur radio (4FSK, 9 kHz).

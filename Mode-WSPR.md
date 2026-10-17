@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Beacons, 14.0956 MHz |
 
+Step-by-step: [[Tutorial-WSPR]]
+
 ## What WSPR is
 
 WSPR (Weak Signal Propagation Reporter) beacons run in two-minute slots and let amateurs measure how far low-power signals travel.

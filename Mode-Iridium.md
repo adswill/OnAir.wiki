@@ -7,6 +7,8 @@
 | **Default sample rate** | 10 Msps |
 | **In the mode list** | Satellites, 1622 MHz |
 
+Step-by-step: [[Tutorial-Iridium]]
+
 ## What Iridium is
 
 Iridium is a constellation of 66 low-orbit satellites for satellite phones and data. Its L-band downlink near 1626 MHz carries pager messages, ring alerts and signalling.

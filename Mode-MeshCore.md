@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | LoRa mesh, 869.618 MHz |
 
+Step-by-step: [[Tutorial-MeshCore]]
+
 ## What MeshCore is
 
 MeshCore is another open LoRa mesh network for off-grid messaging, with repeater nodes and adverts.

@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | IoT, 868.1 MHz |
 
+Step-by-step: [[Tutorial-LoRaWAN]]
+
 ## What LoRaWAN is
 
 LoRaWAN is the low-power wide-area network standard for IoT devices. OnAir can see the clear headers of frames, never the encrypted payload.

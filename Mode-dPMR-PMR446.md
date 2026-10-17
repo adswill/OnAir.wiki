@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Digital voice, 6.25 kHz |
 
+Step-by-step: [[Tutorial-dPMR-PMR446]]
+
 ## What dPMR / PMR446 is
 
 dPMR and PMR446 are licence-free digital and analogue handheld radio services in Europe, 16 channels near 446 MHz.

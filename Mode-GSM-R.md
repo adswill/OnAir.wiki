@@ -7,6 +7,8 @@
 | **Default sample rate** | 5 Msps |
 | **In the mode list** | Railway, 921 - 925 MHz |
 
+Step-by-step: [[Tutorial-GSM-R]]
+
 ## What GSM-R is
 
 GSM-R is the railway version of GSM, around 921 to 925 MHz in Europe, used for train control and communication.

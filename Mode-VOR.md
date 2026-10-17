@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Radial, 108-118 MHz |
 
+Step-by-step: [[Tutorial-VOR]]
+
 ## What VOR is
 
 VOR beacons (108 to 118 MHz) give aircraft a bearing to or from a ground station, identified by a Morse code ident.

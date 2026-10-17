@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Weather alerts, 162.55 MHz |
 
+Step-by-step: [[Tutorial-NOAA-Weather-Radio-SAME]]
+
 ## What NOAA Weather Radio SAME is
 
 NOAA Weather Radio broadcasts weather alerts in the US and Canada on seven narrow-FM channels (162.400 to 162.550 MHz). Each alert starts with a SAME (Specific Area Message Encoding) burst that carries the event, the areas and the time.

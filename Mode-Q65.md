@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | WSJT, 14.100 MHz |
 
+Step-by-step: [[Tutorial-Q65]]
+
 ## What Q65 is
 
 Q65 is a weak-signal digital mode of the WSJT family, decoded by the same receiver as FT8.

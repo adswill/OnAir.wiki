@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Digital voice, 145.375 MHz |
 
+Step-by-step: [[Tutorial-D-STAR]]
+
 ## What D-STAR is
 
 D-STAR is the amateur digital voice and data system from Icom and JARL, with callsign routing and slow data.

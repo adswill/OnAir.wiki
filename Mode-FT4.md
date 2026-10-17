@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | WSJT, 14.080 MHz |
 
+Step-by-step: [[Tutorial-FT4]]
+
 ## What FT4 is
 
 FT4 is the contest-oriented relative of FT8, with 7.5-second slots.

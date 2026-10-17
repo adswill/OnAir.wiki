@@ -7,6 +7,8 @@
 | **Default sample rate** | 10 Msps |
 | **In the mode list** | Cable |
 
+Step-by-step: [[Tutorial-DVB-C]]
+
 ## What DVB-C is
 
 DVB-C is the digital cable television standard (J.83 annex A and C, 16 to 256-QAM). It needs a feed from a cable network, not an antenna.

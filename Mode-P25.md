@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Digital voice, 12.5 kHz |
 
+Step-by-step: [[Tutorial-P25]]
+
 ## What P25 is
 
 APCO Project 25 is the digital radio standard of public safety in North America and other regions, conventional or trunked.

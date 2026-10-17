@@ -5,6 +5,8 @@
 | **Group** | [TV](Modes#tv) |
 | **In the mode list** | 8-VSB, North America |
 
+Step-by-step: [[Tutorial-ATSC]]
+
 ## What ATSC is
 
 ATSC 1.0 is the digital television standard of North America and South Korea (8VSB modulation, 6 MHz channels, MPEG-2 transport stream).

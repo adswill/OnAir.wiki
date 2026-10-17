@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | AFSK, 144.8 MHz |
 
+Step-by-step: [[Tutorial-APRS-AFSK]]
+
 ## What APRS (AFSK) is
 
 APRS is the amateur packet system that shares positions, weather and messages (AX.25 at 1200 baud AFSK on 144.800 MHz in Europe).

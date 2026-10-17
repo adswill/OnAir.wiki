@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Satellites, 2 m / 70 cm |
 
+Step-by-step: [[Tutorial-CubeSat-telemetry]]
+
 ## What CubeSat telemetry is
 
 Many small amateur satellites broadcast telemetry as AX.25, GOMspace or CCSDS packets on 2 m and 70 cm. Their downlinks are open to anyone with a radio.

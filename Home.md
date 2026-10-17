@@ -2,14 +2,14 @@
 
 **OnAir** is a free, open-source SDR decoder for macOS, Windows, Linux and Android. Connect a radio (HackRF, RTL-SDR, Airspy, SDRplay, BladeRF, LimeSDR, USRP, PlutoSDR, Fobos, RX888, a network radio or a Hamlib rig), pick one of **111 modes in 14 groups**, and watch or listen to what is on the air: digital TV and radio, aircraft and ships, satellites, two-way radio, pagers, sensors, amateur radio and more. OnAir is a receiver: it never decrypts anything. No radio yet? Press **Tour** in the app and try a built-in demo signal. Licence: GPL-3.0-or-later.
 
-> **New here?** Read [Install](Install), then [Your first reception](Your-first-reception).
+> **New here?** Read [Install](Install), then [Getting started](Getting-started) and [Your first reception](Your-first-reception).
 
 ## Quick links
 
 - **Getting started:** [Install](Install), [Your first reception](Your-first-reception), [Main window](Main-window), [Settings and files](Settings-and-files)
 - **Radios:** [Supported radios](Supported-radios) (HackRF, RTL-SDR, Airspy, SDRplay, BladeRF / LimeSDR / USRP, PlutoSDR, Fobos, RX888, network radios, SoapySDR, Hamlib, sound card)
 - **Modes:** [All 111 modes](Modes), in groups: [TV](Modes#tv), [Broadcast radio](Modes#broadcast-radio), [Aviation](Modes#aviation), [Maritime](Modes#maritime), [Satellite & navigation](Modes#satellite--navigation), [Two-way radio](Modes#two-way-radio), [Cellular & rail](Modes#cellular--rail), [Pagers](Modes#pagers), [IoT & sensors](Modes#iot--sensors), [Weather & science](Modes#weather--science), [Amateur: digital](Modes#amateur-digital), [Amateur: voice & packet](Modes#amateur-voice--packet), [HF utility](Modes#hf-utility), [General & tools](Modes#general--tools)
-- **Tutorials:** [Step-by-step projects](Tutorials)
+- **Tutorials:** [All tutorials and guides](Tutorials): one step-by-step page per mode, plus guides to the app's features
 - **Reference:** [Command line](Command-line), [Remote-control API](Remote-control-API), [Voice codecs](Voice-codecs), [Transmit](Transmit), [Build from source](Build-from-source), [Contributing](Contributing), [Code map](Code-map)
 - **Help:** [Troubleshooting](Troubleshooting), [FAQ](FAQ)
 - **Project:** [Legal](Legal), [Privacy](Privacy), [Signal samples](Signal-samples), [Live map](Live-map), [Android](Android), [Changelog](Changelog)

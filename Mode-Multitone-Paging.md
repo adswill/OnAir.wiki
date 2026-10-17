@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Pagers, tones and FFSK |
 
+Step-by-step: [[Tutorial-Multitone-Paging]]
+
 ## What Multitone Paging is
 
 Multitone Electronics is a UK maker of pagers used in hospitals and industrial sites. The air interface is narrowband FM with FFSK; the message layout is not public, so this mode is a detector.

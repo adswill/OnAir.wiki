@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Data link, 8.9 MHz |
 
+Step-by-step: [[Tutorial-HFDL]]
+
 ## What HFDL is
 
 HFDL is the HF data link that gives aircraft on oceanic and polar routes a data connection to ground stations when VHF is out of range.

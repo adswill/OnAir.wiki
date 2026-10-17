@@ -7,6 +7,8 @@
 | **Default sample rate** | 2.4 Msps |
 | **In the mode list** | Digital voice |
 
+Step-by-step: [[Tutorial-DMR]]
+
 ## What DMR is
 
 DMR is a digital two-way radio standard (TDMA, 12.5 kHz) used by businesses, public services and amateurs.

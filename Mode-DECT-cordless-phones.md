@@ -6,6 +6,8 @@
 | **Default sample rate** | 5 Msps |
 | **In the mode list** | DECT cordless phones and base stations on the ten carriers 1881.792... |
 
+Step-by-step: [[Tutorial-DECT-cordless-phones]]
+
 ## What DECT cordless phones is
 
 DECT is the cordless phone standard. In Europe its ten carriers run from 1881.792 to 1897.344 MHz.

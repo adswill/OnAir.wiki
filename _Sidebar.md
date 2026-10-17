@@ -1,4 +1,15 @@
 **[Home](Home)**
+- [Install](Install)
+- [Getting started](Getting-started)
+- [Tutorials](Tutorials)
+- [Modes](Modes)
+- [Radios](Supported-radios)
+- [FAQ](FAQ)
+- [Troubleshooting](Troubleshooting)
+- [Changelog](Changelog)
+- [Contributing](Contributing)
+- [Legal](Legal)
+
 
 **Getting started**
 - [Install](Install)

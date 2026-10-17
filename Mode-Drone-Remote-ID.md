@@ -7,6 +7,8 @@
 | **Default sample rate** | 20 Msps |
 | **In the mode list** | Drones, 2.4 GHz |
 
+Step-by-step: [[Tutorial-Drone-Remote-ID]]
+
 ## What Drone Remote ID is
 
 Drone Remote ID (ASTM F3411 and ASD-STAN EN 4709-002) is the broadcast many drones are required to send, with their ID, position and operator location, over Bluetooth LE or Wi-Fi.

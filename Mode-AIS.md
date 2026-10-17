@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Ships, 162 MHz |
 
+Step-by-step: [[Tutorial-AIS]]
+
 ## What AIS is
 
 AIS is the transponder system on ships: identity, position, course and speed on two VHF channels near 162 MHz.

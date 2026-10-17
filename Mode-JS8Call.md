@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Messaging, 14.078 MHz |
 
+Step-by-step: [[Tutorial-JS8Call]]
+
 ## What JS8Call is
 
 JS8Call is a keyboard messaging mode built on FT8 modulation, with directed messages, relays and heartbeats.

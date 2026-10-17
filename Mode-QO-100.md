@@ -6,6 +6,8 @@
 | **Default sample rate** | 10 Msps |
 | **In the mode list** | Es'hail-2, 10.49 GHz |
 
+Step-by-step: [[Tutorial-QO-100]]
+
 ## What QO-100 is
 
 QO-100 (Es'hail-2) is the first geostationary amateur radio satellite, covering Africa, Europe, the Middle East and Asia, with a narrowband and a wideband transponder at 10.49 GHz.

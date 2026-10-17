@@ -7,6 +7,8 @@
 | **Default sample rate** | 20 Msps |
 | **In the mode list** | LTE, band scan |
 
+Step-by-step: [[Tutorial-Cell-towers]]
+
 ## What Cell towers is
 
 LTE base stations broadcast system information (operator, band, cell identity) that any receiver can read. It is the public part of the signal.

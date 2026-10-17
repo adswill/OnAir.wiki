@@ -7,6 +7,8 @@
 | **Default sample rate** | 10 Msps |
 | **In the mode list** | NCDXF/IARU, Long Dashes, single letters |
 
+Step-by-step: [[Tutorial-HF-beacons]]
+
 ## What HF beacons is
 
 The NCDXF/IARU International Beacon Project transmits on five HF frequencies in a fixed rotation, so you can tell at a glance which bands are open to which parts of the world.

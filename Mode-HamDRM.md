@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Digital SSTV, 14.233 MHz |
 
+Step-by-step: [[Tutorial-HamDRM]]
+
 ## What HamDRM is
 
 HamDRM (EasyPal, QSSTV DRM) sends pictures as files over a DRM-style OFDM signal in a normal SSB bandwidth.

@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Pagers, 512-2400 bd |
 
+Step-by-step: [[Tutorial-POCSAG]]
+
 ## What POCSAG is
 
 POCSAG is the long-standing pager protocol (512, 1200 and 2400 baud) still used by hospitals, fire services and utilities.

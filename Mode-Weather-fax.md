@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Weather charts, HF |
 
+Step-by-step: [[Tutorial-Weather-fax]]
+
 ## What Weather fax is
 
 HF weather fax stations broadcast weather charts and satellite pictures as slow analogue fax signals, mostly for ships.

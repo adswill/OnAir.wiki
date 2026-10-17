@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | WSJT, 14.078 MHz |
 
+Step-by-step: [[Tutorial-JT9]]
+
 ## What JT9 is
 
 JT9 is a weak-signal digital mode of the WSJT family, decoded by the same receiver as FT8.

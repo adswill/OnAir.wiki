@@ -7,6 +7,8 @@
 | **Default sample rate** | 256 ksps |
 | **In the mode list** | LF and HF time codes |
 
+Step-by-step: [[Tutorial-Time-signals]]
+
 ## What Time signals is
 
 Time stations (DCF77, MSF, WWVB, JJY, WWV and others) broadcast the exact time, so radio clocks can set themselves.

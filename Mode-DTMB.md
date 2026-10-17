@@ -7,6 +7,8 @@
 | **Default sample rate** | 10 Msps |
 | **In the mode list** | China, Hong Kong, Cuba |
 
+Step-by-step: [[Tutorial-DTMB]]
+
 ## What DTMB is
 
 DTMB is the digital terrestrial television standard of China, Hong Kong, Macau and Cuba.

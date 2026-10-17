@@ -6,6 +6,8 @@
 | **Default sample rate** | 2.5 Msps |
 | **In the mode list** | Hydrogen line, 1420 MHz |
 
+Step-by-step: [[Tutorial-Radio-astronomy]]
+
 ## What Radio astronomy is
 
 The hydrogen line at 1420.4058 MHz lets amateurs map the Milky Way with a small dish and an SDR.

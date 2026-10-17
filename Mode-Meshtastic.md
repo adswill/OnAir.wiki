@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | LoRa mesh, 869.525 MHz |
 
+Step-by-step: [[Tutorial-Meshtastic]]
+
 ## What Meshtastic is
 
 Meshtastic is an open LoRa mesh network for off-grid text messaging between small battery-powered nodes.

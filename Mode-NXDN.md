@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Digital voice, 6.25 / 12.5 kHz |
 
+Step-by-step: [[Tutorial-NXDN]]
+
 ## What NXDN is
 
 NXDN is a digital two-way radio standard from Icom and Kenwood used by businesses and utilities.

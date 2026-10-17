@@ -7,6 +7,8 @@
 | **Default sample rate** | 20 Msps |
 | **In the mode list** | 5G NR, GSCN scan |
 
+Step-by-step: [[Tutorial-5G-NR-cells]]
+
 ## What 5G NR cells is
 
 5G NR cells broadcast synchronisation and master information blocks (SS/PBCH) that identify the cell. OnAir reads that public broadcast only.

@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Network info, 380 - 470 MHz |
 
+Step-by-step: [[Tutorial-TETRA]]
+
 ## What TETRA is
 
 TETRA is the digital trunked radio standard used by emergency services and organisations in many countries. OnAir shows network information only: what the base station broadcasts (network and colour code, location area, carriers, services, neighbours and whether encryption is used). It does not decode voice or messages.

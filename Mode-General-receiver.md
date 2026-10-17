@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | NFM / AM / SSB / CW |
 
+Step-by-step: [[Tutorial-General-receiver]]
+
 ## What General receiver is
 
 A general receiver demodulates what you click on: NFM, WFM, AM, SSB and CW, with filter, squelch and S-meter.

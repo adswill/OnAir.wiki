@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Keyboard chat, 14.070 MHz |
 
+Step-by-step: [[Tutorial-PSK31]]
+
 ## What PSK31 is
 
 PSK31 is a narrow keyboard-to-keyboard chat mode (31.25 baud) that fits in 60 Hz of spectrum.

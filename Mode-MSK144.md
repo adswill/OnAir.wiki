@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Meteor scatter, 28.145 MHz |
 
+Step-by-step: [[Tutorial-MSK144]]
+
 ## What MSK144 is
 
 MSK144 is a fast WSJT mode for meteor-scatter contacts.

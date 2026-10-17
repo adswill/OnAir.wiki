@@ -7,6 +7,8 @@
 | **Default sample rate** | 10 Msps |
 | **In the mode list** | Satellite |
 
+Step-by-step: [[Tutorial-DVB-S-S2]]
+
 ## What DVB-S/S2 is
 
 DVB-S and DVB-S2 are the satellite television standards. You receive them with a dish and an LNB, and the radio sees the LNB output (the intermediate frequency).

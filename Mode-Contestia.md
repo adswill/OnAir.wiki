@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Keyboard, 14.1095 MHz |
 
+Step-by-step: [[Tutorial-Contestia]]
+
 ## What Contestia is
 
 Contestia is a keyboard-to-keyboard digital mode from the fldigi family, related to Olivia.

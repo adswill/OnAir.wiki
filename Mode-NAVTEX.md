@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Ship warnings, 518 kHz |
 
+Step-by-step: [[Tutorial-NAVTEX]]
+
 ## What NAVTEX is
 
 NAVTEX is the maritime safety information service: navigational warnings and weather broadcast as text, mainly on 518 kHz.

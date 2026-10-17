@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | LoRa, 433.775 MHz |
 
+Step-by-step: [[Tutorial-LoRa-APRS]]
+
 ## What LoRa APRS is
 
 LoRa APRS carries APRS positions over LoRa on 433.775 MHz in Europe.

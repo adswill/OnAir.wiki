@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Link establishment, 14.109 MHz |
 
+Step-by-step: [[Tutorial-HF-ALE]]
+
 ## What HF ALE is
 
 Automatic Link Establishment (2G ALE) is the protocol HF stations use to call each other and agree on a working channel.

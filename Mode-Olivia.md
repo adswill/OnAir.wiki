@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Keyboard, 14.1065 MHz |
 
+Step-by-step: [[Tutorial-Olivia]]
+
 ## What Olivia is
 
 Olivia is a keyboard-to-keyboard digital mode from the fldigi family.

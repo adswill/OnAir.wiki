@@ -1,3 +1,5 @@
+# FAQ
+
 *Short answers to the questions people ask first.*
 
 ## General
@@ -15,7 +17,7 @@ The HackRF One and Pro natively; BladeRF, LimeSDR, USRP, PlutoSDR, Airspy, SDRpl
 No. Press **Tour**, or choose the **synthetic** source: most modes include a built-in test signal. You can also open recordings from the [sample library](Signal-samples).
 
 ### Which operating systems?
-macOS 15 or later (Apple silicon and Intel), Windows 10 / 11 64-bit, Linux x86-64 and arm64. There is no Android app yet: see [Android](Android).
+macOS 15 or later (Apple silicon and Intel), Windows 10 / 11 64-bit, Linux x86-64 and arm64. Android 9 and later is covered on the [Android](Android) page.
 
 ### Why is my radio not found on Windows?
 Install the WinUSB driver with Zadig. See [Troubleshooting](Troubleshooting).
@@ -57,6 +59,39 @@ English, German, French, Spanish, Chinese and Lithuanian, with Portuguese (Brazi
 ### Is there a command line or an API?
 Yes: [onair-cli and dect2scan](Command-line) and a [remote-control HTTP / WebSocket API](Remote-control-API) that is off by default.
 
+### Where do I start?
+[Getting started](Getting-started), then the [Guided tour](Guide-Guided-tour) and the [Tutorials](Tutorials).
+
+### How do I keep my favourite frequencies?
+With the [Memory panel](Guide-Memory-panel) (Ctrl+M), which stores the mode and settings too, and the [Frequency database](Guide-Frequency-database) (Ctrl+Shift+F) for well-known frequencies. Both import and export CSV and JSON.
+
+### How do I find what is active in a band?
+Use the [Fast sweep scanner](Guide-Fast-sweep-scanner) (View > Sweep scanner) and tune to a signal from its list.
+
+### My country's TV channels are wrong or missing.
+Pick the country in the Scan tab (Band plan), or import your own plan: [Band plans](Guide-Band-plans).
+
+### Can I record what I hear?
+Yes: [Record audio](Guide-Record-and-monitor-audio) (WAV, FLAC or MP3) with an optional squelch-style gate ([gating](Guide-Audio-recording-gating)), and **Record IQ** for the raw signal.
+
+### Can I remove background noise from voice?
+The [neural noise remover](Guide-Neural-noise-remover) in the General receiver and Airband, for NFM, WFM and AM speech only.
+
+### Can I use a radio on another computer?
+Yes: rtl_tcp, SoapyRemote, SpyServer, SDR++ server, a PlutoSDR by IP and the SDRplay nRSP-ST through SDRconnect. See [Network radios](Guide-Network-radios).
+
+### Does OnAir support up-converters and LNBs?
+Yes: Ham It Up, Ham It Down, SpyVerter, QO-100 and Ku LNBs and custom converters. See [converters](Guide-Ham-It-Down-and-converters).
+
+### Can I set my computer clock from GPS or a time station?
+Yes, only when you press **Sync now**; see [Clock sources](Guide-Clock-sources).
+
+### Is there a touch layout?
+Yes: [Touch interface](Guide-Touch-interface).
+
+### The picture or fax from the last pass is still there.
+Results are kept until you clear them; see [Clearing pictures](Guide-Clearing-pictures).
+
 ## Privacy and updates
 
 ### What does OnAir send over the internet?
@@ -65,7 +100,17 @@ Almost nothing by default: an update check to GitHub. The map upload, PSK Report
 ### Can I turn off the update check?
 Yes: the version button at the top right has the setting, as well as automatic install and pre-releases.
 
+### What is shared with the public map?
+Only if you agree: decoded positions, never your location. See [Map sharing](Guide-Map-sharing) and [Privacy](Privacy).
+
+### GitHub is blocked where I live. How do I update?
+Use the update mirror: [Update mirror](Guide-Update-mirror).
+
 ## Helping
 
 ### How can I help?
 Send recordings (especially for modes with little real-world testing), bug reports with an IQ recording, and pull requests; or tip on [Ko-fi](https://ko-fi.com/adswill). See [Contributing](Contributing).
+
+## Problems?
+
+See [Troubleshooting](Troubleshooting) for drivers, gain, crackling audio, high CPU, dropped samples, Gatekeeper and antivirus warnings, and how to send a bug report.

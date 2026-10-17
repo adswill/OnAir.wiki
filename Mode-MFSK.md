@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Keyboard, 14.0785 MHz |
 
+Step-by-step: [[Tutorial-MFSK]]
+
 ## What MFSK is
 
 MFSK is a keyboard-to-keyboard digital mode from the fldigi family.

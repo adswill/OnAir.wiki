@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | LoRa, 433.175 MHz |
 
+Step-by-step: [[Tutorial-MeshCom]]
+
 ## What MeshCom is
 
 MeshCom is an amateur LoRa mesh messaging network on 70 cm.

@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Files: audio and IQ |
 
+Step-by-step: [[Tutorial-Signal-workbench]]
+
 ## What Signal workbench is
 
 The Signal workbench takes a recording apart without a radio: a spectrogram, measurements, demodulators and the recovered bits.

@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | WSJT, 14.076 MHz |
 
+Step-by-step: [[Tutorial-JT65]]
+
 ## What JT65 is
 
 JT65 is a weak-signal digital mode of the WSJT family, decoded by the same receiver as FT8.

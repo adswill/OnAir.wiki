@@ -7,6 +7,8 @@
 | **Default sample rate** | 20 Msps |
 | **In the mode list** | D2-MAC, D-MAC satellite |
 
+Step-by-step: [[Tutorial-MAC]]
+
 ## What MAC is
 
 D2-MAC and D-MAC were analogue-digital hybrid satellite television systems of the late 1980s and 1990s, with digital sound and data.

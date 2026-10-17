@@ -16,7 +16,7 @@ Every mode that needs a codec has a small **?** button. It shows whether the lib
 | DAB, DRM, TV, FM | MP2, AAC, H.264 and others | nothing: FFmpeg is inside OnAir |
 | ATSC 3.0 | Dolby AC-4 (patented) | optional libavcodec and libavutil from an FFmpeg with an AC-4 decoder; without it the AC-4 sound is left out, picture and AAC / AC-3 sound still play |
 | HD Radio | HDC (patented) | none: no sound; use nrsc5 |
-| CDR | DRA+ (patented) | none: no sound; you can save the stream |
+| CDR | DRA+ (patent and licence status unclear) | the **DRA+ add-on** (`libonair_dra`) that you build yourself; no sound until you do, the services and data work, and you can save the stream |
 
 **codec2 does not help DMR, P25, NXDN or dPMR.** If a digital-voice mode says "mbelib not found", you need mbelib.
 
@@ -63,6 +63,6 @@ codec2 is open (LGPL-2.1) and **comes with OnAir** as a separate shared library 
 ## Other audio you cannot hear
 
 - **HD Radio** (HDC): stations, data and pictures are shown; use nrsc5 for sound.
-- **CDR** (DRA+): services are listed, no sound. **Save stream** writes the raw audio to `audio-streams/` for FFmpeg builds that have DRA.
+- **CDR** (DRA+): services are listed; the sound needs the DRA+ add-on you build yourself (the CDR panel shows an amber ! notice with a **How to install** button until it is found). **Save stream** writes the raw audio to `audio-streams/` for FFmpeg builds that have DRA.
 - **DTMB in China** (AVS+, AVS2, AVS3, DRA): OnAir plays what its built-in FFmpeg decodes.
 - **Inmarsat Aero** voice (AMBE): P channel data only. **Iridium** voice: counted, not decoded; *Save for iridium-toolkit* writes a `.bits` file.

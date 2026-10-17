@@ -7,6 +7,8 @@
 | **Default sample rate** | 2.4 Msps |
 | **In the mode list** | Weather images, 1694 MHz |
 
+Step-by-step: [[Tutorial-GOES-HRIT]]
+
 ## What GOES HRIT is
 
 GOES geostationary weather satellites broadcast full-disk and regional pictures, plus text products, on 1694.1 MHz (HRIT / LRIT).

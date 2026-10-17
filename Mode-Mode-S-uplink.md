@@ -7,6 +7,8 @@
 | **Default sample rate** | 10 Msps |
 | **In the mode list** | Interrogations, 1030 MHz |
 
+Step-by-step: [[Tutorial-Mode-S-uplink]]
+
 ## What Mode S uplink is
 
 On 1030 MHz, secondary radars and collision-avoidance systems interrogate aircraft transponders. Decoding the interrogations shows which radars are around and what they ask for.

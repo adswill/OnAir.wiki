@@ -5,6 +5,8 @@
 | **Group** | [TV](Modes#tv) |
 | **In the mode list** | NextGen TV |
 
+Step-by-step: [[Tutorial-ATSC-3-0]]
+
 ## What ATSC 3.0 is
 
 ATSC 3.0, also called NextGen TV, is the IP-based successor to ATSC 1.0 with OFDM modulation, LDPC error correction and HEVC video.

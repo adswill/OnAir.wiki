@@ -7,6 +7,8 @@
 | **Default sample rate** | 1 Msps |
 | **In the mode list** | Weather pictures, 137 MHz |
 
+Step-by-step: [[Tutorial-Meteor-M-LRPT]]
+
 ## What Meteor-M LRPT is
 
 Meteor-M is a Russian weather satellite series. Its LRPT downlink on 137 MHz sends live weather pictures that you can receive with a small antenna during each pass.

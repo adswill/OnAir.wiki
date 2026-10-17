@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Keyboard, 14.0715 MHz |
 
+Step-by-step: [[Tutorial-DominoEX]]
+
 ## What DominoEX is
 
 DominoEX is a keyboard-to-keyboard digital mode from the fldigi family.

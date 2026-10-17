@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | AM voice, 118-137 MHz |
 
+Step-by-step: [[Tutorial-Airband]]
+
 ## What Airband is
 
 The civil airband is AM voice between 118 and 137 MHz, with 25 kHz and 8.33 kHz channel spacing, used for air traffic control and airline operations.

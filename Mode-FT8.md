@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | WSJT, 14.074 MHz |
 
+Step-by-step: [[Tutorial-FT8]]
+
 ## What FT8 is
 
 FT8 is the most popular weak-signal digital mode among radio amateurs: 15-second slots, 8-FSK, and contacts that work well below the noise floor of voice.

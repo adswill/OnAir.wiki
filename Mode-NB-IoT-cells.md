@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | NB-IoT, band scan |
 
+Step-by-step: [[Tutorial-NB-IoT-cells]]
+
 ## What NB-IoT cells is
 
 NB-IoT (narrowband IoT) cells are LTE carriers for IoT devices. OnAir lists the cells around you from what each one broadcasts in the clear, such as its physical cell id and operating mode.

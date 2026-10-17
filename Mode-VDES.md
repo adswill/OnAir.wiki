@@ -7,6 +7,8 @@
 | **Default sample rate** | 1 Msps |
 | **In the mode list** | Maritime, VHF |
 
+Step-by-step: [[Tutorial-VDES]]
+
 ## What VDES is
 
 VDES is the successor and extension of AIS, adding terrestrial and satellite data channels in the maritime VHF band.

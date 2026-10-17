@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | WSJT, 14.084 MHz |
 
+Step-by-step: [[Tutorial-FT2]]
+
 ## What FT2 is
 
 FT2 shortens the slot of the FT family to 3.75 seconds for even faster exchanges.

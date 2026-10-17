@@ -7,6 +7,8 @@
 | **Default sample rate** | 20 Msps |
 | **In the mode list** | Drones, 2.4 / 5.8 GHz |
 
+Step-by-step: [[Tutorial-DJI-drones]]
+
 ## What DJI drones is
 
 DJI drone links use wideband OFDM on 2.4 and 5.8 GHz. OnAir classifies the bursts by shape and can read the DroneID broadcast of supported models; this is a guess from the signal, never a certain identification.

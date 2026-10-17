@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | STDMA link, 136.9 MHz |
 
+Step-by-step: [[Tutorial-VDL4]]
+
 ## What VDL4 is
 
 VDL Mode 4 is a VHF aviation data link that uses self-organising TDMA (STDMA) with GFSK on channels between 118 and 137 MHz, around 136.9 MHz. OnAir shows the synchronisation and data bursts and the positions that are sent in the clear.

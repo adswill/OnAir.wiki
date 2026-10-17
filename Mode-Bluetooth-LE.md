@@ -7,6 +7,8 @@
 | **Default sample rate** | 4 Msps |
 | **In the mode list** | Advertising, 2.4 GHz |
 
+Step-by-step: [[Tutorial-Bluetooth-LE]]
+
 ## What Bluetooth LE is
 
 Bluetooth Low Energy devices announce themselves in advertising packets on channels 37, 38 and 39. OnAir lists them like a scanner app, and never connects or pairs.

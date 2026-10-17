@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Digital voice, 14.236 MHz |
 
+Step-by-step: [[Tutorial-FreeDV]]
+
 ## What FreeDV is
 
 FreeDV is open digital voice for HF built around the codec2 vocoder.

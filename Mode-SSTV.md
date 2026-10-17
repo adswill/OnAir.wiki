@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Pictures, 14.230 MHz |
 
+Step-by-step: [[Tutorial-SSTV]]
+
 ## What SSTV is
 
 SSTV sends still pictures over voice-bandwidth radio. It is popular on HF and with the ISS.

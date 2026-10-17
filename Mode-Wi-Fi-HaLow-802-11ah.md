@@ -7,6 +7,8 @@
 | **Default sample rate** | 4 Msps |
 | **In the mode list** | IoT, sub-GHz |
 
+Step-by-step: [[Tutorial-Wi-Fi-HaLow-802-11ah]]
+
 ## What Wi-Fi HaLow (802.11ah) is
 
 Wi-Fi HaLow is IEEE 802.11ah, Wi-Fi in the sub-GHz bands (863 to 868 MHz in the EU, 902 to 928 MHz in the US). OnAir lists the networks from their open beacons, as a Wi-Fi list does.

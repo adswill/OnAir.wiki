@@ -7,6 +7,8 @@
 | **Default sample rate** | 6 Msps |
 | **In the mode list** | Weather pictures, 1.7 GHz |
 
+Step-by-step: [[Tutorial-HRPT-AHRPT]]
+
 ## What HRPT / AHRPT is
 
 HRPT and AHRPT are the high-resolution direct broadcast of polar weather satellites (MetOp, FY-3, formerly NOAA), carrying the full AVHRR image data.

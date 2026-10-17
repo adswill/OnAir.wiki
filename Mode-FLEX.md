@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Pagers, 1600-6400 |
 
+Step-by-step: [[Tutorial-FLEX]]
+
 ## What FLEX is
 
 FLEX is a faster pager protocol from Motorola (1600 to 6400 bit/s) used alongside POCSAG.

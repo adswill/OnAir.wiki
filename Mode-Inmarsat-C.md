@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | EGC, L-band |
 
+Step-by-step: [[Tutorial-Inmarsat-C]]
+
 ## What Inmarsat-C is
 
 Inmarsat-C is a maritime satellite messaging system. Its broadcasts carry safety information (SafetyNET) and system messages.

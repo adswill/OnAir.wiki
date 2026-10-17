@@ -7,6 +7,8 @@
 | **Default sample rate** | 10 Msps |
 | **In the mode list** | Spectrum, waterfall, sweep |
 
+Step-by-step: [[Tutorial-Spectrum-explorer]]
+
 ## What Spectrum explorer is
 
 The spectrum explorer is a measuring tool: look at the band, zoom, measure occupied bandwidth, power and SNR, and sweep ranges.

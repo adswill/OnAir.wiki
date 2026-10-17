@@ -6,6 +6,8 @@
 | **Default sample rate** | 4 Msps |
 | **In the mode list** | ANT+ sensors on 2457 MHz (and other ANT networks on their own... |
 
+Step-by-step: [[Tutorial-ANTplus-sensors]]
+
 ## What ANT+ sensors is
 
 ANT+ is the low-power wireless protocol of many heart-rate straps, bike sensors, power meters and fitness watches, on 2457 MHz.

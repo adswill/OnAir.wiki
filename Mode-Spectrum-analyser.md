@@ -7,6 +7,8 @@
 | **Default sample rate** | 20 Msps |
 | **In the mode list** | Sweep, 1 - 6000 MHz |
 
+Step-by-step: [[Tutorial-Spectrum-analyser]]
+
 ## What Spectrum analyser is
 
 The spectrum analyser sweeps a wide range quickly, with peak hold, averaging, markers and a band overlay.

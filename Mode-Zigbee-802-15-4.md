@@ -7,6 +7,8 @@
 | **Default sample rate** | 4 Msps |
 | **In the mode list** | IoT, 2.4 GHz |
 
+Step-by-step: [[Tutorial-Zigbee-802-15-4]]
+
 ## What Zigbee / 802.15.4 is
 
 Zigbee and other 802.15.4 networks on 2.4 GHz carry smart-home and sensor traffic on channels 11 to 26.

@@ -7,6 +7,8 @@
 | **Default sample rate** | 4 Msps |
 | **In the mode list** | Aero, L-band |
 
+Step-by-step: [[Tutorial-Inmarsat-Aero]]
+
 ## What Inmarsat Aero is
 
 Inmarsat Aero channels are the L-band satellite data link of aircraft (SwiftBroadband and the older Aero C/P channels).

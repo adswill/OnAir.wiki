@@ -7,6 +7,8 @@
 | **Default sample rate** | 8 Msps |
 | **In the mode list** | Balloons, 403 MHz |
 
+Step-by-step: [[Tutorial-Radiosonde]]
+
 ## What Radiosonde is
 
 Radiosondes are small weather instruments carried by balloons, transmitting position and weather data near 400 to 406 MHz.

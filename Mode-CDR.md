@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | China digital radio |
 
+Step-by-step: [[Tutorial-CDR]]
+
 ## What CDR is
 
 CDR (China Digital Radio, GY/T 268) is an OFDM digital radio standard that sits in the FM band (about 87 to 108 MHz).

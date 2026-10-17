@@ -7,6 +7,8 @@
 | **Default sample rate** | 20 Msps |
 | **In the mode list** | Beacons, 2.4 GHz |
 
+Step-by-step: [[Tutorial-Wi-Fi-networks]]
+
 ## What Wi-Fi networks is
 
 Wi-Fi access points announce themselves in beacon frames. OnAir lists the networks like a phone does, from the beacons alone.

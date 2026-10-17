@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | Teletype, 14.080 MHz |
 
+Step-by-step: [[Tutorial-RTTY]]
+
 ## What RTTY is
 
 RTTY is radio teletype: 45.45 baud, two tones 170 Hz apart. It is used by amateurs, contests and weather broadcasts.

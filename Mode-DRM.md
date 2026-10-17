@@ -7,6 +7,8 @@
 | **Default sample rate** | 2 Msps |
 | **In the mode list** | SW, MW, VHF |
 
+Step-by-step: [[Tutorial-DRM]]
+
 ## What DRM is
 
 Digital Radio Mondiale (DRM) is a digital radio standard for long, medium and short wave, with near-FM quality over large distances.
