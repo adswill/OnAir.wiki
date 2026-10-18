@@ -2,13 +2,22 @@
 
 ## Download
 
-Get the file for your system from the [latest release on GitHub](https://github.com/adswill/OnAir/releases/latest) (currently 0.2.6).
+Get the file for your system from the [latest release on GitHub](https://github.com/adswill/OnAir/releases/latest) (currently 0.2.7).
 
 | System | File | How to install |
 |---|---|---|
 | **macOS** 15 or later | `OnAir-...-macos-arm64.dmg` (Apple silicon), `OnAir-...-macos-x86_64.dmg` (Intel) | Open the .dmg and drag OnAir to Applications. |
 | **Windows** 10 / 11, 64-bit | `OnAir-...-windows-x64-setup.exe` or `OnAir-...-windows-x64.zip` | Run the installer, or unpack the zip and start `OnAir.exe`. |
 | **Linux** x86-64 and arm64 | `onair_..._amd64.deb` / `onair_..._arm64.deb`, or `onair-...-portable.tar.gz` | Debian and Ubuntu: `sudo apt install ./onair_<version>_<arch>.deb`. Other distributions: unpack the archive and run `bin/onair`. |
+
+### The 0.2.7 files
+
+| System | File |
+|---|---|
+| Windows | `OnAir-0.2.7-windows-x64-setup.exe`, `OnAir-0.2.7-windows-x64.zip` |
+| macOS | `OnAir-0.2.7-macos-arm64.dmg` (Apple silicon), `OnAir-0.2.7-macos-x86_64.dmg` (Intel) |
+| Linux | `onair_0.2.7_amd64.deb`, `onair_0.2.7_arm64.deb`, `onair-0.2.7-linux-x86_64-portable.tar.gz`, `onair-0.2.7-linux-aarch64-portable.tar.gz` |
+| Android | `OnAir-0.2.7-android.apk` (see [Android](Android)) |
 
 ## macOS
 

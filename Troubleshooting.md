@@ -95,6 +95,10 @@ Hover the **dropped** indicator in the status bar: it says what is happening.
 - Use [Monitor audio](Guide-Record-and-monitor-audio) to listen to a channel in modes without sound of their own.
 - On Linux, sound did not work when OnAir was started with `sudo`; fixed in 0.2.5.
 
+## Android: "App not installed" or the update fails
+
+0.2.7 is signed with a new permanent key, so it cannot be installed over 0.2.6. Uninstall 0.2.6, then install the 0.2.7 APK. Later updates install normally. See [Android](Android).
+
 ## OnAir crashes or does not start
 
 - Crash reports are written to `crash.txt` next to the log; nothing is uploaded.

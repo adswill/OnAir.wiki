@@ -9,7 +9,7 @@ OnAir has several layouts (View menu: Sidebar, Scope, Tiles, Faceplate, Scope: C
 | Menu | What it holds |
 |---|---|
 | **File** | Exit program. |
-| **Mode** | Every mode, in 14 groups, with the keys 1 to 9 for the first nine. |
+| **Mode** | Every mode, in 15 groups (the last one is Plugins), with the keys 1 to 9 for the first nine. |
 | **View** | The layouts, **Text size**, **Reset layout**, **Reset spectrum** (0.2.6; brings back a lost spectrum pane), **Full screen**, **Language**, **Reduce CPU when hidden**, **Show in Discord**, **Passes** (satellite pass planner), **Images**, **Data feeds...**, **Transmit...**, **Map**, **Scanner (highly experimental)**, **Antenna rotator...**, and the **Classic interface**. |
 | **Server** | The opt-in map upload, see [Privacy](Privacy). |
 | **Help** | **Setup wizard** and **Guided tour**. |

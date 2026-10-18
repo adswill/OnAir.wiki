@@ -26,7 +26,7 @@
 
 ## More than USB radios
 
-- [Network radios](Radio-Network-radios): rtl_tcp, SpyServer, SoapyRemote, PlutoSDR by IP, Hermes Lite 2, Red Pitaya, and sharing your own radio.
+- [Network radios](Radio-Network-radios): rtl_tcp, SpyServer, SDR++ server, KiwiSDR, SoapyRemote, PlutoSDR by IP, Hermes Lite 2, Red Pitaya, and sharing your own radio.
 - [Hamlib rigs](Radio-Hamlib-rigs): control a transceiver over a serial CAT link.
 - [Sound card](Radio-Sound-card): a WebSDR, a virtual audio cable or a handheld's speaker as the input.
 - No radio at all: the **synthetic** test signal and **IQ recording file** sources.

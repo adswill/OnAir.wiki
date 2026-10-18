@@ -23,7 +23,7 @@
 
 ## Choosing a mode
 
-Tap the mode chip. The full-screen picker has a **search** box ("search (FT8, LoRa, APRS...)") and the same 14 groups as the desktop list. The mode can only change while the receiver is stopped: "Stop the receiver to change the mode."
+Tap the mode chip. The full-screen picker has a **search** box ("search (FT8, LoRa, APRS...)") and the same 15 groups (the last one is Plugins) as the desktop list. The mode can only change while the receiver is stopped: "Stop the receiver to change the mode."
 
 ## More
 

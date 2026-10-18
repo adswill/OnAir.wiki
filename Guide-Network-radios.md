@@ -30,7 +30,7 @@ For some types a search can fill the address from the answers on your network.
 - **SpyServer:** if it answers but no radio is plugged into it, plug one in and restart the SpyServer.
 - **SDR++ server:** takes one client at a time; close SDR++'s own client first. The source's settings (gain mode, bias tee, AGC and so on) show up under **Radio settings** after connecting.
 - **nRSP-ST:** OnAir connects to SDRconnect, not to the radio itself, because SDRplay's own transport is not public; what SDRplay documents is the SDRconnect WebSocket API. No password is needed or stored. AGC, bias-T and the notches are not in that API, so they are not offered. The implementation was written from the public specification and tested against a simulated SDRconnect; no real nRSP-ST was available, so tell us on GitHub what you see (check).
-- **KiwiSDR:** OnAir does not use KiwiSDR servers as a radio source (check the changelog for later versions). The HF beacon list only mentions them.
+- **KiwiSDR:** supported since 0.2.7 as a network radio (**Add network radio... > KiwiSDR**, port 8073): the Kiwi's IQ mode, 12 kHz of spectrum around the tuned frequency, sent over a WebSocket. It suits narrowband HF modes only. Not yet tested on a real Kiwi. See [KiwiSDR](Guide-KiwiSDR).
 
 ## Sharing your own radio
 

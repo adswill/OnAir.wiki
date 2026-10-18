@@ -114,3 +114,15 @@ Send recordings (especially for modes with little real-world testing), bug repor
 ## Problems?
 
 See [Troubleshooting](Troubleshooting) for drivers, gain, crackling audio, high CPU, dropped samples, Gatekeeper and antivirus warnings, and how to send a bug report.
+
+### Android says the app cannot be installed over 0.2.6.
+The 0.2.7 APK is signed with a new permanent key, so Android will not install it over 0.2.6. Uninstall 0.2.6 first, then install 0.2.7. Later updates install normally. See [Android](Android).
+
+### Can I use a KiwiSDR?
+Yes, since 0.2.7: **Add network radio... > KiwiSDR**. It gives 12 kHz of HF spectrum around the tuned frequency, enough for narrowband modes such as FT8, WSPR, RTTY, CW and the general receiver, not for wide modes. See [KiwiSDR](Guide-KiwiSDR).
+
+### Can I add my own decoder or run OnAir without a screen?
+Yes, both are new in 0.2.7: the [Plugin SDK](Guide-Plugin-SDK) adds a mode or action as a plugin file without rebuilding, and [onair-server](Guide-Headless-server) runs OnAir without a window, controlled from a browser.
+
+### Can OnAir alert me when a plane, ship or word is heard?
+Yes: [Watchlists](Guide-Watchlists) (View > Watchlists) with desktop, sound, ntfy, Telegram and webhook alerts. The [Message database](Guide-Message-database) keeps what was decoded and can search it.

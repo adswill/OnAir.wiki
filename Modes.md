@@ -1,4 +1,4 @@
-*All 111 modes of OnAir, grouped as in the app. Open a mode for its default frequency, sample rate, screens and tips.*
+*All 120 modes of OnAir, grouped as in the app, and the Plugins entry. Open a mode for its default frequency, sample rate, screens and tips.*
 
 ## TV
 
@@ -11,6 +11,7 @@
 - [DVB-C](Mode-DVB-C): DVB-C digital cable television, needs the cable network as the input (not an antenna)
 - [Analog TV](Mode-Analog-TV): Analogue television (PAL, SECAM, NTSC)
 - [MAC](Mode-MAC): MAC/packet satellite TV: picture, 4:3 / 16:9, channel name, digital sound, EuroCrypt detected
+- [FPV video (analog)](Mode-FPV-video-analog): analog drone video links on 5.8 GHz and 1.2 GHz: channels, scan, live picture with sound
 
 ## Broadcast radio
 
@@ -19,6 +20,7 @@
 - [DRM](Mode-DRM): DRM digital radio: DRM30 below 30 MHz, DRM+ in the VHF bands
 - [HD Radio](Mode-HD-Radio): HD Radio: the digital part of hybrid FM and AM stations
 - [CDR](Mode-CDR): CDR: China's digital radio in the FM band
+- [AM broadcast](Mode-AM-broadcast): AM broadcast on medium wave and shortwave, in the general receiver with MW and SW presets
 
 ## Aviation
 
@@ -58,6 +60,7 @@
 - [QO-100](Mode-QO-100): QO-100: the amateur satellite's transponders with exact frequencies from its beacons
 - [CubeSat telemetry](Mode-CubeSat-telemetry): CubeSat telemetry: frames from amateur satellites, named and dumped
 - [Globalstar](Mode-Globalstar): Globalstar: channel activity and Doppler (content is not decoded)
+- [COSPAS-SARSAT 406 MHz](Mode-COSPAS-SARSAT-406-MHz): 406 MHz distress beacons (EPIRB, ELT, PLB), receive only
 
 ## Two-way radio
 
@@ -67,6 +70,7 @@
 - [dPMR / PMR446](Mode-dPMR-PMR446): dPMR: own and called IDs, colour codes, status and short messages, PMR446 channel scan
 - [TETRA](Mode-TETRA): TETRA: the public broadcast information of TETRA cells
 - [TETRAPOL](Mode-TETRAPOL): TETRAPOL: control-channel system information (receive only)
+- [Tone decoders (CTCSS, DCS, DTMF, selcall)](Mode-Tone-decoders-CTCSS-DCS-DTMF-selcall): signalling tones and codes in narrow-FM audio
 
 ## Cellular & rail
 
@@ -96,6 +100,8 @@
 - [Wi-SUN FAN](Mode-Wi-SUN-FAN): Wi-SUN FAN: smart meter and street light mesh networks, nodes and links (receive only, no decryption)
 - [LoRa (raw)](Mode-LoRa-raw): LoRa (raw): point-to-point LoRa frames as hex and text, SF / bandwidth set or searched (receive only, no decryption)
 - [Wi-Fi networks](Mode-Wi-Fi-networks): Wi-Fi networks: the access points around you, from the beacons they broadcast
+- [Wireless M-Bus (meters)](Mode-Wireless-M-Bus-meters): utility meters on 868 and 169 MHz
+- [Z-Wave](Mode-Z-Wave): Z-Wave G.9959 frame monitor (R1, R2, R3)
 
 ## Weather & science
 
@@ -105,6 +111,8 @@
 - [Time signals](Mode-Time-signals): Time signals: the time stations and your computer clock against them
 - [Ionospheric sounders](Mode-Ionospheric-sounders): Ionospheric sounders: chirp ionosondes and the ionogram they give
 - [Radio astronomy](Mode-Radio-astronomy): Radio astronomy: the hydrogen line of the Milky Way
+- [e-Czas (225 kHz, Poland)](Mode-e-Czas-225-kHz-Poland): Poland's official time on 225 kHz long wave
+- [Meteor scatter](Mode-Meteor-scatter): ping detector for GRAVES and other CW beacons
 
 ## Amateur: digital
 
@@ -129,6 +137,7 @@
 - [THOR](Mode-THOR): THOR: robust keyboard text
 - [DominoEX](Mode-DominoEX): DominoEX: keyboard text that ignores tuning
 - [Hellschreiber](Mode-Hellschreiber): Hell: text drawn as a picture
+- [MT63](Mode-MT63): MT63 keyboard mode, 500, 1000 and 2000 Hz
 
 ## Amateur: voice & packet
 
@@ -152,5 +161,9 @@
 - [General receiver](Mode-General-receiver): General receiver: NFM, WFM, AM, USB, LSB and CW anywhere
 - [Spectrum explorer](Mode-Spectrum-explorer): Spectrum explorer: look, measure and sweep
 - [Spectrum analyser](Mode-Spectrum-analyser): Spectrum analyser: fast wide sweeps with markers and band labels
+
+## Plugins
+
+- [Plugins](Mode-Plugins): the plugin manager; modes added by plugins appear in the list under their own names
 
 See also the [Legal](Legal) notes, [Voice codecs](Voice-codecs) and [Supported radios](Supported-radios).

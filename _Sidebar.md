@@ -23,6 +23,17 @@
 - [Live map](Live-map)
 - [Signal samples](Signal-samples)
 
+**Tools and guides (0.2.7)**
+- [Band survey](Guide-Band-survey)
+- [Message database](Guide-Message-database)
+- [Watchlists](Guide-Watchlists)
+- [TV recorder](Guide-TV-recorder)
+- [Time machine](Guide-Time-machine)
+- [Pass scheduler](Guide-Pass-scheduler)
+- [Plugin SDK](Guide-Plugin-SDK)
+- [Headless server](Guide-Headless-server)
+- [All guides](Tutorials)
+
 **Radios**
 - [Supported radios](Supported-radios)
   - [HackRF One and Pro](Radio-HackRF)
