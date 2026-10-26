@@ -2,6 +2,8 @@
 
 OnAir Web turns the headless server (`onair-server`) into a WebSDR-style receiver for many people at once. Your SDR captures a wide piece of spectrum; everyone who opens your page gets their own virtual receiver inside it: own frequency, mode, audio and waterfall.
 
+**New to this?** [Host a receiver](Host-a-Receiver) is a step-by-step guide for complete beginners (Windows, Mac, Linux, Raspberry Pi; Tailscale Funnel, Cloudflare Tunnel or router + Caddy; listing on web.on-air.dev).
+
 ## Quick start in 5 minutes
 
 You need: a computer with OnAir's `onair-server` and an SDR (HackRF, RTL-SDR, Airspy and so on). With a HackRF Pro use 10 Msps. OnAir Web is receive-only: nobody who listens can transmit or change your radio.

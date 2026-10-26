@@ -85,6 +85,7 @@
 - [Command line](Command-line)
 - [Remote-control API](Remote-control-API)
 - [OnAir Web](OnAir-Web)
+- [Host a receiver](Host-a-Receiver)
 - [Voice codecs](Voice-codecs)
 - [Transmit](Transmit)
 - [Build from source](Build-from-source)

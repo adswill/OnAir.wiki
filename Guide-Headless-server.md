@@ -2,6 +2,8 @@
 
 `onair-server` is OnAir without a window. The SDR is plugged into the computer that runs it (a Raspberry Pi in the attic, a Linux box, a Windows PC with no screen); you control it from a web browser on any other device, or from the desktop app or a script through the network. There is no cloud and no relay: the browser connects straight to the server. Nothing leaves your network unless you forward a port yourself.
 
+**New to this?** [Host a receiver](Host-a-Receiver) is a step-by-step guide for complete beginners (Windows, Mac, Linux, Raspberry Pi; Tailscale Funnel, Cloudflare Tunnel or router + Caddy; listing on web.on-air.dev).
+
 Status: built and tested with the synthetic test signal and fake clients only. **Not tried with a real radio, a real Raspberry Pi, a real browser on a phone or on a real Windows service.**
 
 ## Quick start
